@@ -602,6 +602,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Tura](https://github.com/Tura-AI/tura) - Rust-based local coding agent runtime that executes multi-step repository workflows as runtime-managed macro command graphs with task-scoped context management across CLI and gateway interfaces. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/Tura-AI/tura?style=social)
 - [Cloudroom](https://github.com/davidondrej/cloudroom) - Sandbox runner for executing coding agent CLIs such as Claude Code, Codex, Pi, and OpenCode on isolated Git branches and moving live sessions between local and cloud machines. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/davidondrej/cloudroom?style=social)
 - [Olivares AI](https://github.com/olivaresai/olivares) - Self-hosted Linux server that runs Claude Code, Codex, OpenCode and other coding agents for several people from a browser, with cloud or local models, approvals and a signed audit record. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/olivaresai/olivares?style=social)
+- [Localix CLI](https://github.com/localixai/localix-cli) - Coding agent for the terminal, editors and CI in one Rust binary with no background daemon, working with cloud or local models (Ollama, LM Studio, llama-server) and running commands in a sandbox. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/localixai/localix-cli?style=social)
 
 #### Prompt Engineering & Structured Outputs
 
