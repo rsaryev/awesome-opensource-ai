@@ -496,6 +496,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Mainplane](https://github.com/mainplane-ai/mainplane) - Open source agent harness and multi-machine workspace: orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/mainplane-ai/mainplane?style=social)
 - [Codex on Crack](https://github.com/ethanplusai/codex-on-crack) - Coordinates Codex and Claude Code sessions across projects with a panel for tracking activity and replies. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/ethanplusai/codex-on-crack?style=social)
 - [MyAgents](https://github.com/hAcKlyc/MyAgents) - Local-first desktop agent workbench with multiple AI runtimes, session handoff, scheduled tasks, MCP tools and optional multi-device delegation. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/hAcKlyc/MyAgents?style=social)
+- [Offdesk](https://github.com/zalify/offdesk) - Self-hosted platform for running teams of AI agents across computers with task handoffs and persistent agent state. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/zalify/offdesk?style=social)
 
 #### Agent Protocols & Standards
 
@@ -554,7 +555,7 @@ Good entries should have a clear reason to exist. They should help people build,
 #### Autonomous Coding Agents
 
 - [OpenBitFun](https://github.com/openBitFun/OpenBitFun) - Open-source coding agent with a Rust runtime, desktop and CLI interfaces, self-hosted remote access, and support for custom tools and skills. ![GitHub stars](https://img.shields.io/github/stars/openBitFun/OpenBitFun?style=social)
-- [ThinkRail (JetBrains)](https://github.com/JetBrains/thinkrail) - Agentic IDE built around pi with Git-worktree isolation, durable SPEC.md project knowledge, concurrent agent sessions, MCP servers, and desktop or CLI hosts. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/JetBrains/thinkrail?style=social)
+- [ThinkRail](https://github.com/thinkrail/thinkrail) - Agentic IDE built around pi with Git-worktree isolation, durable SPEC.md project knowledge, concurrent agent sessions, MCP servers, and desktop or CLI hosts. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/thinkrail/thinkrail?style=social)
 - [Free Claude Code](https://github.com/Alishahryar1/free-claude-code) - Multi-provider proxy and launcher for Claude Code, Codex, and Pi with a local Admin UI to route coding agents to 31+ cloud and local LLM backends. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Alishahryar1/free-claude-code?style=social)
 - [Background Agents](https://github.com/open-inspect/background-agents) - Open-source background coding agent system inspired by Ramp's Inspect, supporting file and environment snapshots, cron-based automation, and multi-provider models. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/open-inspect/background-agents?style=social)
 - [OpenHands (ex-OpenDevin)](https://github.com/OpenHands/OpenHands) - Full-featured open-source AI software engineer. ![GitHub stars](https://img.shields.io/github/stars/OpenHands/OpenHands?style=social)
@@ -602,6 +603,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Tura](https://github.com/Tura-AI/tura) - Rust-based local coding agent runtime that executes multi-step repository workflows as runtime-managed macro command graphs with task-scoped context management across CLI and gateway interfaces. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/Tura-AI/tura?style=social)
 - [Cloudroom](https://github.com/davidondrej/cloudroom) - Sandbox runner for executing coding agent CLIs such as Claude Code, Codex, Pi, and OpenCode on isolated Git branches and moving live sessions between local and cloud machines. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/davidondrej/cloudroom?style=social)
 - [Olivares AI](https://github.com/olivaresai/olivares) - Self-hosted Linux server that runs Claude Code, Codex, OpenCode and other coding agents for several people from a browser, with cloud or local models, approvals and a signed audit record. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/olivaresai/olivares?style=social)
+- [MiniMax Code](https://github.com/MiniMax-AI/minimax-code) - Coding agent harness with terminal and headless interfaces, SDKs, and support for multiple model providers. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/MiniMax-AI/minimax-code?style=social)
+- [CodexHost](https://github.com/BytePioneer-AI/codex-host) - Desktop interface for coordinating coding agents across sessions and machines. LGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/BytePioneer-AI/codex-host?style=social)
 - [Localix CLI](https://github.com/localixai/localix-cli) - Coding agent for the terminal, editors and CI in one Rust binary with no background daemon, working with cloud or local models (Ollama, LM Studio, llama-server) and running commands in a sandbox. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/localixai/localix-cli?style=social)
 
 #### Prompt Engineering & Structured Outputs
@@ -692,6 +695,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Xenon](https://github.com/xianyu-sheng/Xenon) - Verifiable terminal coding agent combining an append-only evidence hash chain, a single deterministic verification gate, and a manual-verification checklist for what it could not check (multi-provider, MCP-ready, MIT). ![GitHub stars](https://img.shields.io/github/stars/xianyu-sheng/Xenon?style=social)
 - [Agent Beacon](https://github.com/Asymptote-Labs/agent-beacon) - Cross-harness memory layer written in Go that persists and refines context across AI coding agents. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Asymptote-Labs/agent-beacon?style=social)
 - [funes](https://github.com/huggingface/funes) - Indexes coding agent sessions for searchable memory and sharing through Hugging Face datasets. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/huggingface/funes?style=social)
+- [Beads](https://github.com/gastownhall/beads) - Dependency-aware issue tracker that provides persistent task state for coding agents. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/gastownhall/beads?style=social)
 
 ## 5. Retrieval-Augmented Generation (RAG) & Knowledge
 
@@ -821,6 +825,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) - Large-scale OCR suite with detection, recognition, and layout analysis, used widely for document digitization and downstream RAG pipelines. ![GitHub stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=social)
 - [DocETL (UC Berkeley)](https://github.com/ucbepic/docetl) - Agentic LLM-powered data processing and ETL system for complex document processing. Query rewriting and evaluation for unstructured data analysis with 80% higher accuracy than baselines. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/ucbepic/docetl?style=social)
 - [kordoc](https://github.com/chrisryugj/kordoc) - TypeScript library, CLI, and MCP server that converts Korean documents (HWP 3.x/5.x, HWPX, HWPML) as well as PDF, DOCX, XLSX, PPTX, and images to Markdown and structured data. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/chrisryugj/kordoc?style=social)
+- [LangExtract](https://github.com/google/langextract) - Python library that extracts structured information from text with language models and maps results to source passages. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/google/langextract?style=social)
 
 #### LLM Application Frameworks
 
@@ -1741,6 +1746,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub) - Continuously verified dataset of free-tier and trial-credit LLM API offers from 60+ providers, each entry dated and sourced, with a no-auth JSON API, CSV and llms.txt. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/pacocartones/free-llm-api-hub?style=social)
 - [Awesome AI Papers](https://github.com/zhaoyang97/awesome-papers) - Bilingual (English and Chinese) deep-reading notes for 131 AI papers across five eras, covering historical context, method breakdowns, failed baselines, idea lineage, and modern perspectives. CC BY-NC 4.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/zhaoyang97/awesome-papers?style=social)
 - [Best MCP Servers](https://github.com/bestmcpservers/best-mcp-servers) - Curated directory of Model Context Protocol (MCP) servers organized by category, with a searchable web catalog. CC0-1.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/bestmcpservers/best-mcp-servers?style=social)
+- [Awesome AI Agents & Templates](https://github.com/VectoreeAI/awesome-ai-agents-templates) - Bilingual curated list of AI projects organized by task, with links to upstream repositories. ![GitHub stars](https://img.shields.io/github/stars/VectoreeAI/awesome-ai-agents-templates?style=social)
 
 ---
 

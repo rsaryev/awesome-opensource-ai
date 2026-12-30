@@ -99,10 +99,6 @@ Bad description:
 
 Use the [pull request template](.github/pull_request_template.md) and link to the evidence for each eligibility requirement. Explain what the project helps people do.
 
-### Automated review queue (star check)
-
-Listing PRs touching `README.md` are checked automatically by CI before entering our automated review queue. Star this repository before opening a PR if you want it picked up automatically by the next review pass (you can also run `gh api -X PUT /user/starred/tonyzedginidze/awesome-opensource-ai`). Inclusion itself is always judged strictly on the eligibility requirements and curation criteria above; if you prefer not to star or the bot missed your star, leave a note on the PR for manual maintainer review.
-
 ---
 
 ## Category Guidance

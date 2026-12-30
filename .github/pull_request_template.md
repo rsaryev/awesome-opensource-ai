@@ -15,10 +15,6 @@ Briefly explain what the project helps people build, study, run, evaluate, or un
 - At least 25 GitHub stars or a link showing independent downstream use:
 - Install or run instructions in a public, unarchived repository:
 
-## Automated review queue
-
-- [ ] Starred this repository so CI routes the PR into the automated review queue (inclusion is still judged strictly on the eligibility requirements above; if you prefer not to star, mention it here for manual maintainer review).
-
 ---
 
 Optional (no effect on review):
